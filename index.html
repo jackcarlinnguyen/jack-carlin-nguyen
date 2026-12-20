@@ -120,7 +120,7 @@
     .beat-caption strong { display: block; font-size: 0.73rem; font-weight: 600; color: var(--white); letter-spacing: 0.03em; }
     .beat-caption span { font-family: 'DM Mono', monospace; font-size: 0.62rem; color: rgba(168,196,212,0.75); }
 
-    .project-gallery { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid rgba(232,101,26,0.12); border-bottom: none; }
+    .project-gallery { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid rgba(232,101,26,0.12); border-bottom: none; }
     .project-gallery .beat-img { aspect-ratio: 4/3; border-right: 1px solid rgba(232,101,26,0.12); }
     .project-gallery .beat-img:last-child { border-right: none; }
     .project-gallery .beat-caption { padding: 0.45rem 0.7rem; }
@@ -189,6 +189,7 @@
       .project-beat.flip { direction: ltr; }
       .beat-img { aspect-ratio: 16/9; }
       .project-gallery { grid-template-columns: 1fr 1fr; }
+      .project-gallery .beat-img:last-child { grid-column: 1 / -1; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
       .project-header { grid-template-columns: auto 1fr; }
       .proj-stats { display: none; }
@@ -424,10 +425,6 @@
   </div>
 
   <div class="project-gallery">
-    <div class="beat-img">
-      <img loading="lazy" decoding="async" src="jetcool-fixture.jpg" alt="Fixture CAD with press plate over the thermal test vehicle">
-      <div class="beat-caption"><strong>Fixture &middot; SolidWorks</strong><span>Press plate over TTV</span></div>
-    </div>
     <div class="beat-img">
       <img loading="lazy" decoding="async" src="jetcool-ttv-section.jpg" alt="Section view of heating block in insulation">
       <div class="beat-caption"><strong>Section View</strong><span>Heater bore in insulation</span></div>
