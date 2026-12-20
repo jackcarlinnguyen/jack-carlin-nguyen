@@ -115,6 +115,11 @@
     .beat-caption strong { display: block; font-size: 0.73rem; font-weight: 600; color: var(--white); letter-spacing: 0.03em; }
     .beat-caption span { font-family: 'DM Mono', monospace; font-size: 0.62rem; color: rgba(168,196,212,0.75); }
 
+    .project-gallery { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid rgba(232,101,26,0.12); border-bottom: none; }
+    .project-gallery .beat-img { aspect-ratio: 4/3; border-right: 1px solid rgba(232,101,26,0.12); }
+    .project-gallery .beat-img:last-child { border-right: none; }
+    .project-gallery .beat-caption { padding: 0.45rem 0.7rem; }
+
     .beat-content { padding: 2.2rem 2.5rem; display: flex; flex-direction: column; justify-content: center; gap: 0.9rem; background: rgba(13,31,45,0.5); }
     .beat-tag { font-family: 'DM Mono', monospace; font-size: 0.63rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); }
     .beat-heading { font-family: 'Bebas Neue', sans-serif; font-size: 1.3rem; letter-spacing: 0.05em; color: var(--white); line-height: 1.2; }
@@ -178,6 +183,7 @@
       .project-beat { grid-template-columns: 1fr; }
       .project-beat.flip { direction: ltr; }
       .beat-img { aspect-ratio: 16/9; }
+      .project-gallery { grid-template-columns: 1fr 1fr; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
       .project-header { grid-template-columns: auto 1fr; }
       .proj-stats { display: none; }
@@ -283,9 +289,130 @@
     <div class="section-rule"></div>
   </div>
 
-  <!-- NER header -->
+  <!-- JETCOOL header -->
   <div class="project-header">
     <div class="proj-num">01</div>
+    <div>
+      <div class="proj-info-title">Thermal Functional Tester &amp; Module Dryer &middot; JetCool Technologies</div>
+      <div class="proj-info-sub">End-of-Line Test &amp; Process Tooling &middot; Co-op &middot; Jul &ndash; Dec 2026</div>
+    </div>
+    <div class="proj-stats">
+      <div class="ps"><div class="ps-val">400 W</div><div class="ps-lbl">Heater</div></div>
+      <div class="ps"><div class="ps-val">dT + dP</div><div class="ps-lbl">Per Unit</div></div>
+      <div class="ps"><div class="ps-val">&minus;15 &deg;C</div><div class="ps-lbl">Dew Pt</div></div>
+      <div class="ps"><div class="ps-val">&lt;15 min</div><div class="ps-lbl">Dry Time</div></div>
+    </div>
+  </div>
+
+  <div class="project-beat">
+    <div class="beat-img">
+      <img src="images/jetcool-module.jpg" alt="Jack holding a module at the JetCool test bench" style="object-position: center 58%;">
+      <div class="beat-caption">
+        <strong>Module at the Test Bench</strong>
+        <span>JetCool Technologies &middot; Littleton, MA</span>
+      </div>
+    </div>
+    <div class="beat-content">
+      <div class="beat-tag">The Problem</div>
+      <h3 class="beat-heading">dP Passes. Does It Cool?</h3>
+      <p class="beat-body">A module can pass a pressure drop test and still be a bad module. dP tells you the flow path is open. It doesn&rsquo;t tell you the thing actually cools.</p>
+      <p class="beat-body">So the tester nests each module on a thermal test vehicle, runs 400 W into it at a 40 &deg;C inlet, and measures the temperature rise from inlet to outlet alongside dP. A good module and a badly assembled one look the same on dP. Add dT and they don&rsquo;t. It caught differences at a resolution dP couldn&rsquo;t reach, so it became the final check before modules ship to customers.</p>
+    </div>
+  </div>
+
+  <div class="project-beat flip">
+    <div class="beat-img">
+      <img src="images/jetcool-parts.jpg" alt="Copper heating element block and calcium silicate insulation">
+      <div class="beat-caption">
+        <strong>Heating Element + Insulation</strong>
+        <span>The two parts I designed &middot; copper block &middot; calcium silicate</span>
+      </div>
+    </div>
+    <div class="beat-content">
+      <div class="beat-tag">Heater &amp; Insulation</div>
+      <h3 class="beat-heading">Sized to 400 W</h3>
+      <p class="beat-body">The 400 W target set the size of the heating element, so that part was straightforward. Insulation was a judgment call. I went with calcium silicate. It was already familiar around the lab, and it works as both a thermal and an electrical insulator, which matters with a 400 W heater in the stack.</p>
+      <p class="beat-body">I designed both parts, from the CAD through the drawings.</p>
+    </div>
+  </div>
+
+  <div class="project-beat">
+    <div class="beat-img">
+      <img src="images/jetcool-fixture-bench.jpg" alt="EOL thermal functional test fixture on the bench with printed press plate, toggle clamp, thermocouple reader and power meter">
+      <div class="beat-caption">
+        <strong>EOL Test Fixture on the Bench</strong>
+        <span>Printed press plate &middot; toggle clamp &middot; thermocouple reader &middot; power meter</span>
+      </div>
+    </div>
+    <div class="beat-content">
+      <div class="beat-tag">Fixture</div>
+      <h3 class="beat-heading">Press Plates That Fit Every Module</h3>
+      <p class="beat-body">Each module needs a plate that seats it without a friction fit and without slop. I landed on a 0.15 mm offset from the module outline. Plate height stays near an inch above the module so the compression force is the same on every unit. They&rsquo;re 3D printed in PLA, so more are easy to make. Infill mattered more than I expected.</p>
+      <div class="beat-tag">Test Plan</div>
+      <ul class="beat-bullets">
+        <li>Flow before power. Power off before flow stops.</li>
+        <li>Re-trim to <strong>400 W</strong> at every flow point (0.6, 0.9, 1.8 LPM), because power drifts with chiller temperature.</li>
+        <li>Written so other modules can reuse it.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="project-gallery">
+    <div class="beat-img">
+      <img src="images/jetcool-fixture.jpg" alt="Fixture CAD with press plate over the thermal test vehicle">
+      <div class="beat-caption"><strong>Fixture &mdash; SolidWorks</strong><span>Press plate over TTV</span></div>
+    </div>
+    <div class="beat-img">
+      <img src="images/jetcool-ttv-section.jpg" alt="Section view of heating block in insulation">
+      <div class="beat-caption"><strong>Section View</strong><span>Heater bore in insulation</span></div>
+    </div>
+    <div class="beat-img">
+      <img src="images/jetcool-heater-block.jpg" alt="Machined copper heating block">
+      <div class="beat-caption"><strong>Heating Block</strong><span>Machined copper</span></div>
+    </div>
+    <div class="beat-img">
+      <img src="images/jetcool-assembled.jpg" alt="Copper block seated in calcium silicate insulation">
+      <div class="beat-caption"><strong>Assembled</strong><span>Block seated in insulation</span></div>
+    </div>
+  </div>
+
+  <div class="project-beat flip">
+    <div class="beat-img">
+      <img src="images/dryer-bench.jpg" alt="Module dryer bench with vacuum manifold, dew point sensor, heating pad and Arduino readout">
+      <div class="beat-caption">
+        <strong>Module Dryer Bench</strong>
+        <span>Vacuum manifold &middot; dew point sensor &middot; heating pad &middot; Arduino readout</span>
+      </div>
+    </div>
+    <div class="beat-content">
+      <div class="beat-tag">Module Dryer</div>
+      <h3 class="beat-heading">Dry to &minus;15 &deg;C Dew Point</h3>
+      <p class="beat-body">Water left inside a module is a problem you can&rsquo;t see, so we measure it. The dryer pulls vacuum while a dew point sensor reads from inside the module. The target is &minus;15 &deg;C.</p>
+      <p class="beat-body">The catch is physics. Vacuum makes water evaporate, and evaporation cools the module, which slows the drying. A heating pad puts the heat back. I wired an Arduino to the sensor and put the reading on an LED screen so production could run it with no extra steps.</p>
+      <ul class="beat-bullets">
+        <li>Dry time went from <strong>1 hr 15 min</strong> to <strong>under 15 min</strong> with the fixture I designed</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="project-beat">
+    <div class="beat-img">
+      <img src="images/jetcool-team.jpg" alt="JetCool co-op team in front of the JetCool wall">
+      <div class="beat-caption">
+        <strong>JetCool Co-op Team</strong>
+        <span>Littleton, MA &middot; Fall 2026</span>
+      </div>
+    </div>
+    <div class="beat-content">
+      <div class="beat-tag">In Use</div>
+      <h3 class="beat-heading">Both Tools Are Running</h3>
+      <p class="beat-body">The tester is the last check before modules go out to customers, and it comes down to one question. Was it assembled properly? The dryer gets modules to dew point in a fraction of the time it used to take.</p>
+    </div>
+  </div>
+
+  <!-- NER header -->
+  <div class="project-header">
+    <div class="proj-num">02</div>
     <div>
       <div class="proj-info-title">Motor Cooling System — Northeastern Electric Racing</div>
       <div class="proj-info-sub">Formula-Style EV Race Team · Sept 2025 – Present</div>
@@ -384,7 +511,7 @@
 
   <!-- STEM TOY header -->
   <div class="project-header">
-    <div class="proj-num">02</div>
+    <div class="proj-num">03</div>
     <div>
       <div class="proj-info-title">Gear Marble Drop — STEM Toy</div>
       <div class="proj-info-sub">Cornerstone of Engineering II · Northeastern University Oakland · Spring 2025</div>
@@ -443,7 +570,7 @@
 
   <!-- ROBOTICS header -->
   <div class="project-header">
-    <div class="proj-num">03</div>
+    <div class="proj-num">04</div>
     <div>
       <div class="proj-info-title">FIRST Robotics — FTC &amp; FRC</div>
       <div class="proj-info-sub">Mechanical Design · Fabrication · Drive Coach · 2021–2024 · World Championship Qualifier</div>
@@ -525,7 +652,7 @@
       <div class="skill-tags">
         <span class="skill-tag">Data Acquisition</span><span class="skill-tag">Failure Analysis</span>
         <span class="skill-tag">Root Cause</span><span class="skill-tag">Iterative Redesign</span>
-        <span class="skill-tag">V&amp;V</span>
+        <span class="skill-tag">V&amp;V</span><span class="skill-tag">Thermal Testing</span>
       </div>
     </div>
     <div class="skill-block">
@@ -548,7 +675,15 @@
   <div class="exp-list">
     <div class="exp-item">
       <div>
-        <div class="exp-role">Motor Cooling Student Engineer</div>
+        <div class="exp-role">Mechanical Engineering Co-op</div>
+        <div class="exp-org">JetCool Technologies (A Flex Company)</div>
+        <div class="exp-desc">End-of-line thermal functional tester: heater and insulation design, press plate fixtures, test plan. Module dryer with dew point readout, cutting dry time from 1 hr 15 min to under 15 min.</div>
+      </div>
+      <div class="exp-date">Jul 2026 &ndash; Dec 2026</div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <div class="exp-role">Motor Cooling Lead</div>
         <div class="exp-org">Northeastern Electric Racing</div>
         <div class="exp-desc">Cooling circuit mass reduction, pump bracket design, swirl pot lid redesign, bench validation, PDM integration.</div>
       </div>
@@ -613,7 +748,7 @@
   </div>
   <div class="footer-badge">
     <span class="dot"></span>
-    Available for Co-op · Fall 2026
+    Available for Co-op · Fall 2027
   </div>
 </footer>
 
