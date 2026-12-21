@@ -230,6 +230,14 @@
     }
     .hero-profile-card-text { font-size: 0.78rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
     .hero-profile-card-text strong { color: var(--white); display: block; font-size: 0.92rem; margin-bottom: 0.1rem; font-weight: 600; }
+
+    @media print {
+      @page { size: Letter; margin: 0.4in; }
+      * { animation: none !important; transition: none !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      nav { position: static !important; }
+      .project-beat, .exp-item, .skill-block, .stat-card, .beat-img, .project-gallery { break-inside: avoid; page-break-inside: avoid; }
+      .project-header, .section-header { break-after: avoid; }
+    }
   </style>
 </head>
 <body>
@@ -285,7 +293,7 @@
       <div class="stat-desc">Pulled down from 20+ &deg;C &middot; heated fixture + vacuum</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num">20&ndash;50</div>
+      <div class="stat-num">20+</div>
       <div class="stat-lbl">Modules Tested</div>
       <div class="stat-desc">Thermal functional tester &middot; end-of-line check on unreleased products</div>
     </div>
@@ -314,7 +322,7 @@
     </div>
     <div class="proj-stats">
       <div class="ps"><div class="ps-val">400 W</div><div class="ps-lbl">Heater</div></div>
-      <div class="ps"><div class="ps-val">20&ndash;50</div><div class="ps-lbl">Modules Tested</div></div>
+      <div class="ps"><div class="ps-val">20+</div><div class="ps-lbl">Modules Tested</div></div>
       <div class="ps"><div class="ps-val">&minus;15 &deg;C</div><div class="ps-lbl">Dew Pt</div></div>
       <div class="ps"><div class="ps-val">&lt;15 min</div><div class="ps-lbl">Dry Time</div></div>
     </div>
@@ -335,7 +343,7 @@
       <p class="beat-body">So the tester nests each module on a thermal test vehicle and runs 400 W into it at a 40 &deg;C inlet. At each flow point I log the inlet-to-outlet dT, the TTV temperature, and dP. A good module and a badly assembled one look the same on dP. They don&rsquo;t look the same across all three. The tester caught differences dP couldn&rsquo;t resolve, so it became the end-of-line check for modules that are not on the market yet.</p>
       <div class="beat-tag">What It Caught</div>
       <ul class="beat-bullets">
-        <li>Run on <strong>20 to 50 modules</strong></li>
+        <li>Run on <strong>20+ modules</strong></li>
         <li>Missing internal parts, mis-seated parts, and blocked or restricted flow</li>
       </ul>
     </div>
@@ -480,7 +488,7 @@
     <div class="proj-num">02</div>
     <div>
       <div class="proj-info-title">Vehicle 27 Motor Cooling System &middot; Northeastern Electric Racing</div>
-      <div class="proj-info-sub">Formula-Style EV &middot; Motor Cooling Lead &middot; Sept 2025 &ndash; Present</div>
+      <div class="proj-info-sub">Formula-Style EV &middot; Motor Cooling Lead &middot; Jun 2026 &ndash; Present</div>
     </div>
     <div class="proj-stats">
       <div class="ps"><div class="ps-val">1 Loop</div><div class="ps-lbl">Was 2 Pumps</div></div>
@@ -501,7 +509,7 @@
     <div class="beat-content">
       <div class="beat-tag">The Job</div>
       <h3 class="beat-heading">I Own the Vehicle 27 Cooling System</h3>
-      <p class="beat-body">The 25A loop ran two pumps, a swirl pot and about 10 ft of hose. One pump failed, the swirl pot leaked, and the rad mount got zip tied. For Vehicle 27 I set the goal: one loop, one radiator, no swirl pot, a mount that is stiff from the start.</p>
+      <p class="beat-body">The Vehicle 25 loop ran two pumps, a swirl pot and about 10 ft of hose. One pump failed, the swirl pot leaked, and the rad mount got zip tied. For Vehicle 27 I set the goal: one loop, one radiator, no swirl pot, a mount that is stiff from the start.</p>
       <div class="beat-tag">Lead Scope</div>
       <ul class="beat-bullets">
         <li>Lead a team of <strong>4 to 6</strong> and sit on the team&rsquo;s leadership group</li>
@@ -513,21 +521,21 @@
 
   <div class="project-beat flip">
     <div class="beat-img" style="background:#0A1822; aspect-ratio: auto; display:flex; flex-direction:column;">
-      <svg viewBox="0 20 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Effective UA by radiator and fan configuration. Big automotive rad: 64.9, 59.4, 92.6 W/K. Small automotive rad: 35.7, 73.1, 82.3 W/K. Corsair 280 with two Noctua fans: 49.6 W/K." style="width:100%;height:auto;display:block;"><g font-family="DM Mono, monospace" font-size="12" fill="#A8C4D4"><line x1="60" y1="300" x2="625" y2="300" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="304" text-anchor="end">0</text><line x1="60" y1="240" x2="625" y2="240" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="244" text-anchor="end">25</text><line x1="60" y1="180" x2="625" y2="180" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="184" text-anchor="end">50</text><line x1="60" y1="120" x2="625" y2="120" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="124" text-anchor="end">75</text><line x1="60" y1="60" x2="625" y2="60" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="64" text-anchor="end">100</text><text x="60" y="44" fill="#FFFFFF" font-size="12">Effective UA, W/K (higher is better)</text><rect x="80" y="144.2" width="48" height="155.8" fill="#3A6A8F"/><text x="104.0" y="138.2" text-anchor="middle" fill="#FFFFFF">64.9</text><text x="104.0" y="316" text-anchor="middle" font-size="10">1 cheap</text><rect x="138" y="157.4" width="48" height="142.6" fill="#3A6A8F"/><text x="162.0" y="151.4" text-anchor="middle" fill="#FFFFFF">59.4</text><text x="162.0" y="316" text-anchor="middle" font-size="10">2 stock</text><rect x="196" y="77.8" width="48" height="222.2" fill="#6F8FA8"/><text x="220.0" y="71.8" text-anchor="middle" fill="#FFFFFF">92.6</text><text x="220.0" y="316" text-anchor="middle" font-size="10">2 Noctua</text><text x="162" y="340" text-anchor="middle" fill="#FFFFFF" font-size="13">Big auto rad</text><rect x="288" y="214.3" width="48" height="85.7" fill="#3A6A8F"/><text x="312.0" y="208.3" text-anchor="middle" fill="#FFFFFF">35.7</text><text x="312.0" y="316" text-anchor="middle" font-size="10">1 cheap</text><rect x="346" y="124.6" width="48" height="175.4" fill="#3A6A8F"/><text x="370.0" y="118.6" text-anchor="middle" fill="#FFFFFF">73.1</text><text x="370.0" y="316" text-anchor="middle" font-size="10">2 stock</text><rect x="404" y="102.5" width="48" height="197.5" fill="#6F8FA8"/><text x="428.0" y="96.5" text-anchor="middle" fill="#FFFFFF">82.3</text><text x="428.0" y="316" text-anchor="middle" font-size="10">2 Noctua</text><text x="370" y="340" text-anchor="middle" fill="#FFFFFF" font-size="13">Small auto rad</text><rect x="496" y="181.0" width="48" height="119.0" fill="#E8651A"/><text x="520.0" y="175.0" text-anchor="middle" fill="#FFFFFF">49.6</text><text x="520.0" y="316" text-anchor="middle" font-size="10">2 Noctua</text><text x="520" y="340" text-anchor="middle" fill="#FFFFFF" font-size="13">Corsair 280</text></g></svg>
+      <svg viewBox="0 20 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Effective UA by radiator and fan configuration. Large motorcycle rad: 64.9, 59.4, 92.6 W/K. Small motorcycle rad: 35.7, 73.1, 82.3 W/K. Corsair 280 with two Noctua fans: 49.6 W/K." style="width:100%;height:auto;display:block;"><g font-family="DM Mono, monospace" font-size="12" fill="#A8C4D4"><line x1="60" y1="300" x2="625" y2="300" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="304" text-anchor="end">0</text><line x1="60" y1="240" x2="625" y2="240" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="244" text-anchor="end">25</text><line x1="60" y1="180" x2="625" y2="180" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="184" text-anchor="end">50</text><line x1="60" y1="120" x2="625" y2="120" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="124" text-anchor="end">75</text><line x1="60" y1="60" x2="625" y2="60" stroke="#A8C4D4" stroke-opacity="0.18"/><text x="52" y="64" text-anchor="end">100</text><text x="60" y="44" fill="#FFFFFF" font-size="12">Effective UA, W/K (higher is better)</text><rect x="80" y="144.2" width="48" height="155.8" fill="#3A6A8F"/><text x="104.0" y="138.2" text-anchor="middle" fill="#FFFFFF">64.9</text><text x="104.0" y="316" text-anchor="middle" font-size="10">1 cheap</text><rect x="138" y="157.4" width="48" height="142.6" fill="#3A6A8F"/><text x="162.0" y="151.4" text-anchor="middle" fill="#FFFFFF">59.4</text><text x="162.0" y="316" text-anchor="middle" font-size="10">2 stock</text><rect x="196" y="77.8" width="48" height="222.2" fill="#6F8FA8"/><text x="220.0" y="71.8" text-anchor="middle" fill="#FFFFFF">92.6</text><text x="220.0" y="316" text-anchor="middle" font-size="10">2 Noctua</text><text x="162" y="340" text-anchor="middle" fill="#FFFFFF" font-size="13">Large motorcycle rad</text><rect x="288" y="214.3" width="48" height="85.7" fill="#3A6A8F"/><text x="312.0" y="208.3" text-anchor="middle" fill="#FFFFFF">35.7</text><text x="312.0" y="316" text-anchor="middle" font-size="10">1 cheap</text><rect x="346" y="124.6" width="48" height="175.4" fill="#3A6A8F"/><text x="370.0" y="118.6" text-anchor="middle" fill="#FFFFFF">73.1</text><text x="370.0" y="316" text-anchor="middle" font-size="10">2 stock</text><rect x="404" y="102.5" width="48" height="197.5" fill="#6F8FA8"/><text x="428.0" y="96.5" text-anchor="middle" fill="#FFFFFF">82.3</text><text x="428.0" y="316" text-anchor="middle" font-size="10">2 Noctua</text><text x="370" y="340" text-anchor="middle" fill="#FFFFFF" font-size="13">Small motorcycle rad</text><rect x="496" y="181.0" width="48" height="119.0" fill="#E8651A"/><text x="520.0" y="175.0" text-anchor="middle" fill="#FFFFFF">49.6</text><text x="520.0" y="316" text-anchor="middle" font-size="10">2 Noctua</text><text x="520" y="340" text-anchor="middle" fill="#FFFFFF" font-size="13">Corsair 280</text></g></svg>
       <div class="beat-caption" style="position:static;">
         <strong>Radiator and Fan Characterization</strong>
-        <span>297 W heater &middot; 21 &deg;C ambient &middot; cheap import vs 25A stock vs Noctua industrial fans</span>
+        <span>297 W heater &middot; 21 &deg;C ambient &middot; cheap import vs Vehicle 25 stock vs Noctua industrial fans</span>
       </div>
     </div>
     <div class="beat-content">
       <div class="beat-tag">Test &amp; Validate</div>
       <h3 class="beat-heading">Fans Were the Bigger Lever</h3>
-      <p class="beat-body">I built the bench and swept three radiators at the same 297 W heater power, with different fan configurations on the two automotive rads. Wall power meter on the heater, inlet and outlet thermocouples at 1 Hz, fan power as the airflow measurement.</p>
+      <p class="beat-body">I built the bench and swept three radiators at the same 297 W heater power, with different fan configurations on the two motorcycle rads. Wall power meter on the heater, inlet and outlet thermocouples at 1 Hz, fan power as the airflow measurement.</p>
       <ul class="beat-bullets">
         <li>No air outlet temp, so I report effective UA as heater power over (water inlet minus ambient)</li>
-        <li>Big auto rad beat the small one at the best fans, <strong>92.6 vs 82.3 W/K</strong>, about 13%</li>
-        <li>On the big auto rad, going from the two stock 25A fans to two Noctua industrial fans was <strong>+56% UA</strong>, so budget went to fans first</li>
-        <li>The Corsair XR5 280 V2 with the Noctuas came in at <strong>49.6 W/K</strong>. Lower UA, but it clears 297 W and its small form factor made packaging far easier, so that is what the car runs</li>
+        <li>The large motorcycle rad beat the small one at the best fans, <strong>92.6 vs 82.3 W/K</strong>, about 13%</li>
+        <li>On the large motorcycle rad, going from the two stock Vehicle 25 fans to two Noctua industrial fans was <strong>+56% UA</strong>, so budget went to fans first</li>
+        <li>The Corsair XR5 280 V2 with the Noctuas came in at <strong>49.6 W/K</strong>. Lower UA, but it rejects 297 W at a 6 K inlet-to-ambient delta and its small form factor made packaging far easier, so that is what the car runs</li>
         <li>Water dT held at 0.75 to 0.81 &deg;C on five of six runs, about 5.5 L/min (calculated, not measured)</li>
       </ul>
     </div>
@@ -642,17 +650,17 @@
       <div>
         <div class="exp-role">Motor Cooling Lead</div>
         <div class="exp-org">Northeastern Electric Racing</div>
-        <div class="exp-desc">Lead a team of 4 to 6 on the leadership group. Own the Vehicle 27 cooling system: single loop architecture, radiator and fan characterization bench, rad mount and tube routing in CAD, and the design reviews.</div>
+        <div class="exp-desc">Lead a team of 4 to 6 on the leadership group. Promoted from Student Engineer (Sep 2025). Own the Vehicle 27 cooling system: single loop architecture, radiator and fan characterization bench, rad mount and tube routing in CAD, and the design reviews.</div>
       </div>
-      <div class="exp-date">Sept 2025 – Present</div>
+      <div class="exp-date">Jun 2026 &ndash; Present</div>
     </div>
     <div class="exp-item">
       <div>
-        <div class="exp-role">Makerspace Explorer, Fabrication Technician &amp; Trainer</div>
+        <div class="exp-role">Makerspace Explorer</div>
         <div class="exp-org">EXP Makerspace, Northeastern University</div>
-        <div class="exp-desc">Certified MIG &amp; TIG welding trainer. Support 10+ users/shift. Diagnose print failures, weld defects, geometry issues. Translate CAD to manufacturable parts.</div>
+        <div class="exp-desc">Train users on MIG and TIG welding and hold operator certifications for printers, laser cutters, and shop equipment. Support 10+ users per shift. Diagnose print failures and weld defects and recommend DFM changes.</div>
       </div>
-      <div class="exp-date">Sept 2025 – Present</div>
+      <div class="exp-date">Sep 2025 &ndash; Present</div>
     </div>
     
   </div>
